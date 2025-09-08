@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="root" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" onKeyPressed="#onKeyPressed" onKeyReleased="#onKeyReleased" prefHeight="950.0" prefWidth="1360.0" stylesheets="@css/application.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlador.JuegoEsquivaController">
+   <children>
+      <ImageView fx:id="personaje" fitHeight="145.0" fitWidth="51.0" layoutX="742.0" layoutY="442.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../recursos/Personajes/Principal.png" />
+         </image>
+      </ImageView>
+      <Text fx:id="tiempoText" layoutX="10" layoutY="20" styleClass="tiempo-text" />
+   </children>
+</AnchorPane>

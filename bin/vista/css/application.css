@@ -1,0 +1,42 @@
+.root {
+    -fx-font-family: "Arial";
+}
+
+.button {
+    -fx-background-color: #ffeb3b;
+    -fx-text-fill: #000000;
+    -fx-font-size: 14px;
+    -fx-padding: 10px;
+    -fx-border-color: #000000;
+    -fx-border-width: 2px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #4caf50;
+}
+
+.button:pressed {
+    -fx-background-color: #388e3c;
+}
+
+.tiempo-text {
+    -fx-font-family: "Arial";
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-fill: linear-gradient(from 0% 0% to 100% 100%, #ffeb3b, #fdd835); /* Gradiente de amarillo */
+    -fx-stroke: #4caf50; /* Contorno */
+    -fx-stroke-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.75), 4, 0, 2, 2); /* Sombra de profundidad */
+}
+
+.label {
+    -fx-font-family: "Arial";
+    -fx-font-size: 18px;
+    -fx-text-fill: #000000;
+    -fx-padding: 5px;
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #ffeb3b, #fdd835); /* Gradiente de amarillo */
+    -fx-border-color: #4caf50; /* Contorno */
+    -fx-border-width: 2px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.75), 4, 0, 2, 2); /* Sombra de profundidad */
+}
